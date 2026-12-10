@@ -1,0 +1,94 @@
+#navbar{
+    display: flex;
+    align-items: center; 
+    background-color: #4f46e5;
+    height: 60px;
+    padding: 0 48px;
+}
+#navbar h3{
+    color: white;
+    margin: 0 auto 0 0;       
+}
+#navbar a{
+    text-decoration: none;
+    color: white;
+    padding: 20px;
+}
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 80px;
+    background-color: #eef2ff;
+    padding: 60px 20px;
+}
+.btn{
+    display: inline-block;
+    background-color: #4338ca;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+.btn:hover{
+    background-color: #4f46e5;
+}
+.profile-pic{
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;      
+    object-fit: cover;       
+    border: 4px solid white;
+}
+.skills{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;       
+    gap: 12px;
+    list-style: none;  
+    padding: 0;
+    margin: 20px 0 0;
+}
+.skills li{
+    background-color: #eef2ff;
+    color: #3730a3;
+    padding: 8px 18px;
+    border-radius: 999px;  
+    font-size: 14px;
+}
+.bout{
+    text-align: center;
+}
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.card {
+    background-color: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 20px;
+}
+.sec{
+    background-color: #f8fafc;
+    text-align: center;
+    align-items: center;
+}
+.con{
+    text-align: center;
+}
+.footer{
+    background-color: #3730a3;
+    text-align: center;
+    padding: 15px;
+}
+.footer a{
+    text-decoration: none;
+    color: white;
+    padding: 50px;
+}
+#navbar a:hover {
+    background-color: #4338ca;
+    border-radius: 5px;
+}
